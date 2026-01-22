@@ -1,0 +1,42 @@
+STREAMLIT:
+It's a Python framework for quickly building interactive web apps.
+I used it because it lets me turn my ML model into a deployable web interface
+without needing to write HTML/CSS/JS - perfect for rapid prototyping and demos.
+
+
+PANDAS:
+The go-to library for data manipulation and analysis. 
+I used it for reading datasets, cleaning data, handling missing values,
+and feature engineering - basically all the data preprocessing before feeding it to my model.
+
+
+SCIKIT LEARN:
+Industry-standard ML library. I used it for preprocessing tasks like scaling features,
+encoding categorical variables, and also for model evaluation metrics and train-test splitting.
+
+XGBOOST:
+Extreme Gradient Boosting - a powerful ensemble learning algorithm. 
+I chose it because it handles complex non-linear relationships well, prevents overfitting
+through regularization, and typically gives better accuracy than simpler models for tabular data.
+
+
+MATPLOTLIB:
+Basic plotting library for data visualization.
+I used it to create charts and graphs to understand data distributions and visualize model performance
+
+JOBLIB
+Used for serialization - saving and loading my trained model. 
+It's more efficient than pickle for large numpy arrays, which ML models often contain.
+
+
+FOLIUM
+Python wrapper for Leaflet.js that creates interactive maps.
+I used it to visualize geographical data - like plotting house locations on a map
+
+PLOTLY
+Interactive visualization library. I used it to create dynamic,
+interactive charts in my Streamlit app - things users can hover over .
+
+BRANCA
+A utility library that works with folium for creating HTML/JS elements.
+It helps with color mapping and legends on the interactive maps
